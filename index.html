@@ -4,11 +4,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>PixelSecret — Curiosidades y Secretos</title>
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="css/styles.css">
 </head>
 <body class="page">
 
-  <!-- Barra superior decorativa -->
   <div class="topbar">
     <div class="topbar__dots">
       <span class="topbar__dot topbar__dot--green"></span>
@@ -18,43 +17,38 @@
     <span class="topbar__title">PixelSecret — Curiosidades y Secretos</span>
   </div>
 
-  <!-- Encabezado principal -->
   <header class="header">
-    <!-- Logo (solo decorativo, sin enlace) -->
     <div class="header__logo">
       <span class="header__logo-icon">🎮</span>
       <span class="header__logo-text">PixelSecret</span>
     </div>
 
-    <!-- Navegación principal -->
     <nav class="header__nav">
       <ul class="header__list">
         <li class="header__item">
-          <a href="#" class="header__link">INICIO</a>
+          <a href="index.html" class="header__link">INICIO</a>
         </li>
 
-        <!-- Elemento con menú desplegable -->
         <li class="header__item header__item--dropdown">
           <button type="button" class="header__link header__link--active" id="dropdownToggle" aria-expanded="false">
             CURIOSIDADES <span class="header__arrow">▾</span>
           </button>
 
-          <!-- Menú desplegable -->
           <ul class="dropdown" id="dropdownMenu">
             <li class="dropdown__item">
-              <a href="#easter-eggs" class="dropdown__link">🥚 Easter Eggs</a>
+              <a href="easter-eggs.html" class="dropdown__link">🥚 Easter Eggs</a>
             </li>
             <li class="dropdown__item">
-              <a href="#bugs-famosos" class="dropdown__link">👾 Bugs Famosos</a>
+              <a href="bugs-famosos.html" class="dropdown__link">👾 Bugs Famosos</a>
             </li>
             <li class="dropdown__item">
-              <a href="#contenido-borrado" class="dropdown__link">✂️ Contenido Borrado</a>
+              <a href="contenido-borrado.html" class="dropdown__link">✂️ Contenido Borrado</a>
             </li>
             <li class="dropdown__item">
-              <a href="#lore-oculto" class="dropdown__link">📜 Lore Oculto</a>
+              <a href="lore-oculto.html" class="dropdown__link">📜 Lore Oculto</a>
             </li>
             <li class="dropdown__item">
-              <a href="#records-miticos" class="dropdown__link">🏆 Récords Míticos</a>
+              <a href="records-miticos.html" class="dropdown__link">🏆 Récords Míticos</a>
             </li>
           </ul>
         </li>
@@ -63,8 +57,69 @@
   </header>
 
   <main class="page__content">
-    <!-- Aquí irá el resto de tu página -->
+
+    <section class="hero">
+      <span class="hero__badge">ARCHIVO CLASIFICADO</span>
+      <h1 class="hero__title">Descubre los secretos ocultos de los videojuegos</h1>
+      <p class="hero__description">
+        Explora los Easter Eggs mejor escondidos, bugs históricos y leyendas del mundo gamer.
+      </p>
+      <a href="#destacados" class="hero__cta">Explorar archivo ▾</a>
+    </section>
+
+    <section class="featured" id="destacados">
+      <h2 class="featured__heading">&gt; SECRETOS DESTACADOS</h2>
+
+      <div class="featured__grid">
+        <article class="card">
+          <img src="img/creper.jpg" alt="Creeper de Minecraft" class="card__image">
+          <div class="card__body">
+            <span class="card__tag">👾 BUG HISTÓRICO • MINECRAFT</span>
+            <h3 class="card__title">El nacimiento accidental del Creeper</h3>
+            <p class="card__text">
+              Notch intentaba modelar un cerdo en 2009, pero confundió los valores de altura y longitud. En lugar de borrar el error, lo pintó de verde y nació el enemigo más icónico del juego.
+            </p>
+            <a href="bugs-famosos.html" class="card__link">Ver más bugs →</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="img/gta.jpg" alt="GTA San Andreas" class="card__image">
+          <div class="card__body">
+            <span class="card__tag">🥚 EASTER EGG • GTA: SAN ANDREAS</span>
+            <h3 class="card__title">El cartel secreto del puente Gant</h3>
+            <p class="card__text">
+              Si subes con un jetpack hasta lo más alto del puente rojo de San Fierro, encontrarás un letrero oculto puesto por los desarrolladores que dice: "Aquí no hay Easter Eggs, vete".
+            </p>
+            <a href="easter-eggs.html" class="card__link">Ver más Easter Eggs →</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="img/crash1.webp" alt="Crash Bandicoot" class="card__image">
+          <div class="card__body">
+            <span class="card__tag">✂️ CONTENIDO BORRADO • CRASH BANDICOOT</span>
+            <h3 class="card__title">Su primer nombre fue "Willy the Wombat"</h3>
+            <p class="card__text">
+              Durante su desarrollo en Naughty Dog en 1996, el personaje no era un bandicut y tenía otro nombre, hasta que decidieron cambiarlo para evitar problemas de derechos de autor.
+            </p>
+            <a href="contenido-borrado.html" class="card__link">Ver más contenido borrado →</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
   </main>
+
+  <footer class="footer">
+    <div class="footer__container">
+      <div class="footer__brand">
+        <span class="footer__logo">🎮 PixelSecret</span>
+        <p class="footer__text">Archivo digital de misterios y curiosidades gamer.</p>
+      </div>
+      <p class="footer__copy">© 2026 PixelSecret — Todos los derechos reservados.</p>
+    </div>
+  </footer>
 
   <script src="script.js"></script>
 </body>
